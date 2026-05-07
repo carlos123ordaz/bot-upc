@@ -1,0 +1,12 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ChatApp from '../components/ChatApp';
+---
+
+<Layout title="Chat">
+  <ChatApp client:load />
+</Layout>
+
+<style>
+  html, body { overflow: hidden; }
+</style>
